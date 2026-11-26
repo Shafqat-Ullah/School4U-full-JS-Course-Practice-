@@ -69,3 +69,7 @@
 // let login = (correctUsername == userName && correctPassowerd ===  userPassowerd) ? "login":"try agin";
 // console.log(login);
 
+let age = 11;
+let result = age>=20 ? "adult": "minor"
+console.log(result);
+
