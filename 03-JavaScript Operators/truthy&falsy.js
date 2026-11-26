@@ -36,4 +36,26 @@
 
 // console.log("3" + 2)
 
-console.log("2" === 2)
+// console.log("2" === 2)
+
+// let result = ("hello"&&"gg")?'statment1':'statment2';
+// console.log(result);
+
+// logical OR
+// console.log(0||"a"|| 11|| null||"ok");
+
+// Logical And
+// console.log(0&&12&&"b"&&13);
+
+// Nullish Coalescing:
+// let a = null ?? "hello"
+// console.log(a);
+
+// let b = 'hello'??null;
+// console.log(b);
+
+// let c = null ?? undefined;
+// console.log(c);
+
+// let d = undefined ?? 0
+// console.log(d);
