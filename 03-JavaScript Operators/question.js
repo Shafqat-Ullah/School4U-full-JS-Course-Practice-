@@ -218,6 +218,90 @@
 
 // 9. What will be the output of the following JavaScript code?
 
+// let x = 10;
+// let y = 5;
+// let z = "10";
+
+// x += y * 2; // Arithmetic + Assignment
+// let isEqual = x == z; // Loose comparison
+// let isStrictEqual = x === z; // Strict comparison
+// let logicTest = (isEqual || isStrictEqual) && !(y > 10); // Logical + Comparison + NOT
+
+// let result = logicTest ? ++x : -- y; // Ternary + Pre-increment/Pre-decrement
+
+// console.log("x:",x);
+// console.log("y:", y);
+// console.log("z:", z);
+// console.log("isEqual:", isEqual);
+// console.log("isStrictEqual:", isStrictEqual);
+// console.log("logicTest:", logicTest);
+// console.log("result:", result);
+// console.log("Type of z:", typeof z); // Unary operator typeof
+
+
+// // Q1
+// let num1 = +(prompt('Enter the value of num1'));
+// let num2 = +(prompt('enter the value of num2'));
+// console.log("the sum of num1 and num2 is :",num1+num2);
+
+// Q2
+// let a=b=c=d=12;
+// console.log(a,b,c,d);
+
+// Q3;
+
+// let number = +(prompt ("enter the number"));
+// let result = number %2== 0 ?"even":'odd';
+// console.log(result);
+
+
+
+// 4. What is the final value of x?
+
+// let x = 5;
+// x += 3;
+// x -= 2;
+// x *= 4;
+// x /= 6;
+// x %= 3;
+
+// console.log(x);
+
+// let number = 141;
+// let rang = (number>=10 && number<=20 )?"include":"out of rang"
+
+// console.log(rang);
+
+
+
+// Q7Take an email and password from the user. If the email or password is incorrect or does not match the stored values, display the
+// message "Invalid email or password." If both email and password match the stored values, display "You are logged in successfully!"
+
+// let email = prompt("Enter Your Email");
+// let password = prompt("Enter your password");
+// let storedEmail = "shafqat@gmail.com";
+// let storePassword = '3121';
+// let result = (email === storedEmail && password === storePassword) ? "You are logged in successfully!" : "Invalid email or password.";
+// console.log(result);
+
+
+
+// 8. What will be the output of the following JavaScript code?
+
+// let a = 5, b = 3, c = 2;
+
+// let result = a++ + -- b * c -- - ++a + b -- / -- c;
+
+// console.log("a:", a);
+// console.log("b:", b);
+// console.log("c:",c);
+// console.log("result:", result);
+
+
+
+
+// 9. What will be the output of the following JavaScript code?
+
 let x = 10;
 let y = 5;
 let z = "10";
@@ -238,3 +322,30 @@ console.log("logicTest:", logicTest);
 console.log("result:", result);
 console.log("Type of z:", typeof z); // Unary operator typeof
 
+
+
+// 10. What will be the output of the following JavaScript code?
+
+// let a = 6;
+// let b = 3;
+// let c = "6";
+
+// a += b << 1; // Bitwise left shift + assignment
+// let d = a & b; // Bitwise AND
+// let e = a | b; // Bitwise OR
+// let f = a ^ b; // Bitwise XOR
+// let g = ~a; // Bitwise NOT
+
+// let check = (a == c) && (d < e) || !(f === e); // Mixed Logical, comparison
+
+// let result = check ? typeof g : -- b; // Ternary + unary + typeof
+
+// console.log("a:", a);
+// console.log("b:", b);
+// console.log("c:", c);
+// console.log("d (a & b):", d);
+// console.log("e (a | b):", e);
+// console.log("f (a ^ b):", f);
+// console.log("g (~a):", g);
+// console.log("check:", check);
+// console.log("result:", result);
