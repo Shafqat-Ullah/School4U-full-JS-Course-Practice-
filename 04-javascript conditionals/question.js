@@ -182,19 +182,48 @@
 
 
 // ........Switch Statement...........
-let color = 'green';
-switch(color){
-    case 'yellow':
-    console.log('ready');
-    break;
-    case 'red':
-    console.log('stop');
-    break ;
-    case 'green':
-        console.log('go');
-        break;
-        default:
-        console.log('invalid color');
+// let color = 'green';
+// switch(color){
+//     case 'yellow':
+//     console.log('ready');
+//     break;
+//     case 'red':
+//     console.log('stop');
+//     break ;
+//     case 'green':
+//         console.log('go');
+//         break;
+//         default:
+//         console.log('invalid color');
 
     
-}
+// }
+
+// Scenario: A website gives discounts based on the total shopping cart amount.
+
+// Question:
+// Write a program where:
+
+// If the cart value is less than $50, no discount is applied.
+// If the cart value is between $50 and $100, apply a 10% discount.
+// If the cart value is more than $100, apply a 20% discount.
+// Display the final cart total after the discount.
+
+let  cardValue = 100;
+ if(cardValue<50){
+    console.log("No discount applied. Final cart total: $", cardValue);
+ }else if (cardValue>= 50 && cardValue<=100){
+    let discount = cardValue * 0.10;
+    let finalTotal = cardValue - discount;
+    console.log("10% discount applied. Final cart total: $", finalTotal);   
+
+
+ }
+ else if (cardValue>100){
+    let discount = cardValue * 0.20;
+    let finalTotal = cardValue - discount;
+    console.log("20% discount applied. Final cart total: $", finalTotal);   
+ }
+ else{
+    console.log("Invalid cart value");
+ }
