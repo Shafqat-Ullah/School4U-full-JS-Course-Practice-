@@ -141,40 +141,60 @@
 // Note that in case of “Deposit” if deposit amount is less than 1Rs produce error otherwise deposit the amount and show 
 // the message with a new balance. And in case of “Withdraw” if withdraw amount is greater than balance then or less 
 // than 1Rs then produce error otherwise withdraw amount and show remaining balance.
-let totalBalance = 10000;
-let userChoice = +prompt("Enter You Choice 1[check balance ] 2[deposit]3[withdraw]4[exit]")
-if (userChoice === 1){
-    console.log("your total balance",totalBalance);
+// let totalBalance = 10000;
+// let userChoice = +prompt("Enter You Choice 1[check balance ] 2[deposit]3[withdraw]4[exit]")
+// if (userChoice === 1){
+//     console.log("your total balance",totalBalance);
     
-}else  if (userChoice === 2){
-   let deposit =  +prompt("Enter YOUr deposit amount ");
-    if (deposit>0){
-        totalBalance+=deposit;
-            console.log("deposit Successfull!");
+// }else  if (userChoice === 2){
+//    let deposit =  +prompt("Enter YOUr deposit amount ");
+//     if (deposit>0){
+//         totalBalance+=deposit;
+//             console.log("deposit Successfull!");
 
-        console.log( "your current balance is ",totalBalance);
+//         console.log( "your current balance is ",totalBalance);
         
-    }
-    else {
-        console.log("Please enter valid amount");
+//     }
+//     else {
+//         console.log("Please enter valid amount");
         
-    }
-} else if (userChoice === 3){
-    let withdraw = +prompt("please enter the amount that you want to withdraw");
-   if (withdraw >0 &&withdraw< totalBalance){
-    totalBalance -= withdraw;
-    console.log("withdraw Successfull!");
+//     }
+// } else if (userChoice === 3){
+//     let withdraw = +prompt("please enter the amount that you want to withdraw");
+//    if (withdraw >0 &&withdraw< totalBalance){
+//     totalBalance -= withdraw;
+//     console.log("withdraw Successfull!");
     
-            console.log( "your current balance is ",totalBalance);
+//             console.log( "your current balance is ",totalBalance);
 
-   }
-   else{
-    console.log("please enter  a valid withdraw amount");
+//    }
+//    else{
+//     console.log("please enter  a valid withdraw amount");
     
-   }
+//    }
     
-}
-else {
-    console.log("Thanks for comming");
+// }
+// else {
+//     console.log("Thanks for comming");
+    
+// }
+
+
+
+// ........Switch Statement...........
+let color = 'green';
+switch(color){
+    case 'yellow':
+    console.log('ready');
+    break;
+    case 'red':
+    console.log('stop');
+    break ;
+    case 'green':
+        console.log('go');
+        break;
+        default:
+        console.log('invalid color');
+
     
 }
