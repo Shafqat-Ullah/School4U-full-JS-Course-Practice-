@@ -273,13 +273,36 @@
 
 // Q2Find the smallest of three numbers. Numbers are given by the user.
 
-let num1 = +prompt("Enter the first number:");
-let num2 = +prompt("Enter the second number:");
-let num3 = +prompt("Enter the third number:");  
-if(num1<num2 && num2<num3){
-    console.log("num1 is lass then",num1)
-}else if(num2<num1&& num2<num3){
-    console.log("num2 is lees then",num2)
-}else{
-    console.log("num3 is less then",num3)
-}
+// let num1 = +prompt("Enter the first number:");
+// let num2 = +prompt("Enter the second number:");
+// let num3 = +prompt("Enter the third number:");  
+// if(num1<num2 && num2<num3){
+//     console.log("num1 is lass then",num1)
+// }else if(num2<num1&& num2<num3){
+//     console.log("num2 is lees then",num2)
+// }else{
+//     console.log("num3 is less then",num3)
+// }
+
+// Q.3- Write a program to manage Role-Based Access Control
+// Given a user role ("admin", "editor", "viewer"):
+// Admin: full access
+// Editor: edit access
+// Viewer: read-only
+// Any other: no access
+// Use switch.
+
+// let userRole = prompt("Enter your role (admin, editor, viewer):");
+// switch(userRole){
+//     case 'admin':
+//         console.log('full access')
+//         break;
+//         case 'editor':
+//             console.log('edit access')
+//             break;
+//             case 'viewer':
+//                 console.log('read only access')
+//                 break;
+//                 default:
+//                     console.log('no access')
+// }
