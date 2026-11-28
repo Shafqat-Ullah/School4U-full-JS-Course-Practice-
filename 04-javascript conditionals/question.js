@@ -209,21 +209,77 @@
 // If the cart value is more than $100, apply a 20% discount.
 // Display the final cart total after the discount.
 
-let  cardValue = 100;
- if(cardValue<50){
-    console.log("No discount applied. Final cart total: $", cardValue);
- }else if (cardValue>= 50 && cardValue<=100){
-    let discount = cardValue * 0.10;
-    let finalTotal = cardValue - discount;
-    console.log("10% discount applied. Final cart total: $", finalTotal);   
+// let  cardValue = 100;
+//  if(cardValue<50){
+//     console.log("No discount applied. Final cart total: $", cardValue);
+//  }else if (cardValue>= 50 && cardValue<=100){
+//     let discount = cardValue * 0.10;
+//     let finalTotal = cardValue - discount;
+//     console.log("10% discount applied. Final cart total: $", finalTotal);   
 
 
- }
- else if (cardValue>100){
-    let discount = cardValue * 0.20;
-    let finalTotal = cardValue - discount;
-    console.log("20% discount applied. Final cart total: $", finalTotal);   
- }
- else{
-    console.log("Invalid cart value");
- }
+//  }
+//  else if (cardValue>100){
+//     let discount = cardValue * 0.20;
+//     let finalTotal = cardValue - discount;
+//     console.log("20% discount applied. Final cart total: $", finalTotal);   
+//  }
+//  else{
+//     console.log("Invalid cart value");
+//  }
+
+
+// Scenario: On a video-streaming platform, verify user access to premium content.
+
+// Question:
+// Write a program to check if a user has a valid subscription. If the user has a subscription,
+
+// If "premium", display "Access to all content".
+// If "standard", display "Access to limited content".
+// If the user doesn't have a subscription, display "Please subscribe to access content.".
+//  let hasSubscribation = true;
+//  let subscribationType = "premium";
+//  if(hasSubscribation) {
+//     if(subscribationType === "premium"){
+//         console.log("Access to all content");
+//     }       
+//    else if(subscribationType === "standard"){
+//         console.log("Access to limited content");
+//     }
+//     else{
+//         console.log("Please subscribe to access content.");
+//     }
+    
+//  }
+
+
+
+
+
+// Q1Give choice to the user to select theme color and set the selected theme color and console it.
+
+// let theme = 'green';
+// // let theme = prompt("Enter the theme color (light, dark, green)");
+// if(theme === 'light'){
+//     console.log("Selected theme color is light");
+// }else if(theme === 'dark'){
+//     console.log("Selected theme color is dark");
+// }else if(theme === 'green'){
+//     console.log("Selected theme color is green");
+// }   else{
+//     console.log("Invalid theme color selected");
+// }
+
+
+// Q2Find the smallest of three numbers. Numbers are given by the user.
+
+let num1 = +prompt("Enter the first number:");
+let num2 = +prompt("Enter the second number:");
+let num3 = +prompt("Enter the third number:");  
+if(num1<num2 && num2<num3){
+    console.log("num1 is lass then",num1)
+}else if(num2<num1&& num2<num3){
+    console.log("num2 is lees then",num2)
+}else{
+    console.log("num3 is less then",num3)
+}
