@@ -692,8 +692,48 @@
 // console.log(`The total consonent is: ${consonentCount}`);
 
 
-let str =("hello this me Shafqat Ullah");
-for(let value of str){
-    console.log(value ,typeof value);
+// let str =("hello this me Shafqat Ullah");
+// for(let value of str){
+//     console.log(value ,typeof value);
     
-}
+// }
+
+// ...........For loop.......................
+// let a = 'shafqat ullah';
+// for(let i = 1; i<=20; i++){
+//     console.log(`my name is : ${a}`);
+// }
+
+
+// ...........While loop.......................
+
+// let a =0;
+// while(a<=20){
+//     console.log(`hello this me shafqat ullah` );
+//     a++;
+// }
+
+
+// ...........Do While loop.......................
+
+// let b = 1;
+// do{
+//     console.log('hello this Shafqat Ullah Khan');
+//     b++
+// }
+// while(b<=2);
+
+
+// ........... for of loop.......................
+// let str = 'Ahmad Khan';
+// for (let a of str){
+//     console.log(a);
+// }
+
+ 
+// ............ for in loop.......................
+
+// let str2 = 'adnan khan';
+// for(let b in str2){
+//     console.log(str2);
+// }
