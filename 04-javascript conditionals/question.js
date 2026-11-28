@@ -324,3 +324,29 @@
 // else   {
 //     console.log("The number is neither divisible by 3 nor by 5");
 // }
+
+
+// Q.5- Create a simple calculator. Take two numbers and an operator (+, -, *, /) and calculate the result using switch.
+
+let num1 = +prompt("Enter the first number:");
+let num2 = +prompt("Enter the second number:");
+let operator = prompt("Enter an operator (+, -, *, /):");
+switch(operator){
+    case '+':
+        console.log("The sum of num1 and num2 is:", num1 + num2);       
+        break;
+    case '-':
+        console.log("The difference of num1 and num2 is:", num1 - num2);    
+    break;
+    case '*':
+        console.log("The product of num1 and num2 is:", num1 * num2)    
+        break;  
+    case '/':
+        if(num2 !== 0){
+            console.log("The quotient of num1 and num2 is:", num1 / num2);
+        }else{
+            console.log("Error: Division by zero is not allowed.");}
+            break;
+            default:
+            console.log("Invalid operator. Please use +, -, *, or /."); 
+        }
