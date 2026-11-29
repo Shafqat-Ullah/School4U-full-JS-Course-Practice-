@@ -203,3 +203,31 @@
 // }
 
 
+// Q5. Simple Password Checker (Fixed Attempts)
+// let password = '123';
+// let userPassword =null
+
+// let attempts=0;
+// while(password !== userPassword &&attempts<3){
+//         userPassword = prompt('enter the correct password')
+//         attempts++;
+// if(userPassword==password){
+
+//     alert('login Successfully');
+    
+// }else if(attempts>=3){
+//     console.log('your attempts is over plz try again');
+    
+// }
+// else {
+//     alert('plz enter correct password');
+    
+// }
+// }
+// Q6 find the factorial of n;
+// let n =5;
+// let fact =1;
+// for(let i=1; i<=5;i++)  {
+//     fact*=i;
+// }
+// console.log("factorial",fact);
