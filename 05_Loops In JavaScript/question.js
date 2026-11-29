@@ -95,34 +95,111 @@
 
 
 
-let playAgain = 'yes';
+// let playAgain = 'yes';
 
-while (playAgain === 'yes') {
-    alert("You wake up in the dark forest!");
+// while (playAgain === 'yes') {
+//     alert("You wake up in the dark forest!");
 
-    let userChoice = prompt("Do you want to go left or right? ");
+//     let userChoice = prompt("Do you want to go left or right? ");
 
-    if (userChoice === 'left') {
-        alert("You see something shiny in the mud!");
-        userChoice = prompt("Do you pick it up? (yes or no) ");
-        if (userChoice === 'yes') {
-            alert("It is a magical stone! you are teleported to safety, you win!");
-        } else {
-            alert("mar gya tu!")
-        }
-    } else {
-        alert("you find a cave!");
-        userChoice = prompt("Do you enter the cave? (yes or no) ")
-        if (userChoice === 'yes') {
-            alert("you barely escape!")
-        } else {
-            alert("acha raat beetega apka!");
-        }
-    }
+//     if (userChoice === 'left') {
+//         alert("You see something shiny in the mud!");
+//         userChoice = prompt("Do you pick it up? (yes or no) ");
+//         if (userChoice === 'yes') {
+//             alert("It is a magical stone! you are teleported to safety, you win!");
+//         } else {
+//             alert("mar gya tu!")
+//         }
+//     } else {
+//         alert("you find a cave!");
+//         userChoice = prompt("Do you enter the cave? (yes or no) ")
+//         if (userChoice === 'yes') {
+//             alert("you barely escape!")
+//         } else {
+//             alert("acha raat beetega apka!");
+//         }
+//     }
 
-    userChoice = prompt("Do you want to play again? (yes or no)")
-    if(userChoice === 'no'){
-        playAgain = 'no';
-        alert("Thanks for playing!")
-    }
-}
+//     userChoice = prompt("Do you want to play again? (yes or no)")
+//     if(userChoice === 'no'){
+//         playAgain = 'no';
+//         alert("Thanks for playing!")
+//     }
+// }
+
+
+// for (let i = 0; i<=100; i++){
+//     if(i%2 ===0){
+//         console.log(i);
+//     }
+// }
+
+// calculate how many vowels and consonents are in a given string using for of loop
+
+// let str = "Hello World";
+// let vowels = 0;
+// let consonents = 0;
+
+// for(let char of str.toLocaleLowerCase()){
+//     if(char === 'a'||  char  === 'e'||char === 'i'||char === 'o' || char === 'u'){
+
+//         vowels++;
+//     }else{
+//         consonents++;
+//     }
+// }
+// console.log("Vowels:", vowels);
+// console.log("Consonants:", consonents);
+
+// 1. Calculate sum of first ‘n’ numbers.
+// let n = 10;
+// let sum = 0;
+// for(let i =1; i<=n; i++){
+//     sum+=i;
+// }
+// console.log("Sum:", sum);
+
+// Calculate the sum of numbers from ‘m’ to ‘n’.
+// let m=10;
+// let n= 10;
+// let sum=0;
+// for(let i =m ; i<=n; i++){
+//     sum+=i;
+// }
+// console.log("Sum:", sum);
+
+// 3. Print all odd numbers from 0 to ‘n’.
+// let n =10;
+// let oddNumbers = [];
+// for(let i = 0; i<=n; i++){
+//     if(i%2 !==0){
+//         oddNumbers.push(i);
+//     }
+// }
+// console.log("Odd Numbers:", oddNumbers);
+ 
+
+// Q4 Create a “Number Knock” game. (ask the user to keep guessing the number
+// until the user enters correct guess) .
+
+// let computerNumber = 6;
+// let  guess=null;
+
+// while(guess!==computerNumber){
+// guess = (prompt('Enter correct number'))
+// if(guess>computerNumber){
+//     console.log('guess Number is to high plz try again');
+    
+// }else if (guess<computerNumber){
+//     console.log('number is too low plz try again');
+    
+// }else if(guess==computerNumber){
+//     console.log('congralation your guess is correct');
+    
+// }
+// else{
+// console.log('plz try valid number')
+// }
+// }
+
+
