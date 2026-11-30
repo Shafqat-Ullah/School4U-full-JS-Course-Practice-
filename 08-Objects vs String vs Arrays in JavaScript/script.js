@@ -360,3 +360,43 @@ const { use } = require("react");
 // let userName = `@${Name}_${Name.length}`;
 
 // console.log(userName);
+
+// let a = 'hello bro how are you';
+// console.log(a.toLocaleUpperCase());
+
+// let name = 'Shafqat Ullah';
+// console.log(name.slice(0,7));
+
+
+// let str = 'hello bro how are you ';
+// console.log(str.split(" "));
+
+// 1. Create a program to take full name from user and generate a username start
+// with @, followed by their full name and ends with underscore followed by the
+// length of full name.
+// let userName = 'hello';
+// console.log('@'+userName+userName.length);
+
+
+// 2. Take a string and a character from the user and:
+// a) count how many times that character appears in the string.
+// b) Case-Insensitive Version
+// c) Find All Occurrence Positions
+
+// let str = 'hello';
+// let ch ='l';
+// let count =0;
+// for(let val of str){
+//     if(val===ch)
+//     {
+        
+//         count++;
+//     }
+
+// }
+// console.log(count);
+
+
+// let str ='hello i am a boy';
+
+// console.log(str.split(" ").length);
