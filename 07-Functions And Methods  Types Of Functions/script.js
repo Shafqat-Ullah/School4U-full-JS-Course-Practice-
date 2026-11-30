@@ -344,7 +344,66 @@
 // },1000)
 
 // iife Function 
-(function(){
-    console.log("hello");
+// (function(){
+//     console.log("hello");
     
-})();
+// })();
+
+
+
+// function functionName(name){
+//    return 'hello bro'+name
+// }
+// console.log(functionName(' Shafqat Ullah'  ))
+// // functionName(' Shafqat Ullah'  )
+
+// // 1. Write a regular function that takes a string and returns it with the first letter capitalized.
+//   function capitalizeFirstLetter(str){
+//     console.log(str.charAt(0).toUpperCase() + str.slice(1));
+//   }
+//   capitalizeFirstLetter("hello world"); // Output: "Hello world"
+
+
+// Q22. Show an alert message that says “Please login” after 5 seconds on your website.
+// setTimeout(() => {
+//   alert("Please login");
+// }, 5000);
+
+// 3. Make an arrow function that takes a price and a discount, and returns the price after
+// discount.
+// let price = 500;
+// let discount = 20;
+
+// let calculateDiscountedPrice = () => {
+//   let result = price - price * (discount / 100);
+//   return result;
+// };
+
+// console.log(calculateDiscountedPrice()); // 400
+
+// function generateUserName(fullName){
+//     return '@'+fullName
+// }
+// console.log(generateUserName('khan'));
+
+// 5. Write a function that takes a traffic light color and gives the correct instruction (e.g. "go"
+// for green, "stop" for red, "caution" for yellow, and "invalid color" for anything else).
+let color = 'red';
+
+function generateColor(color){
+if(color==='green'){
+    console.log('you can go');
+    
+}else if (color==='yellow'){
+    console.log('are you ready');
+    
+}else if (color==='red'){
+    console.log('stop');
+    
+}else{
+    console.log('invalid color');
+    
+}
+}
+
+generateColor('red')
