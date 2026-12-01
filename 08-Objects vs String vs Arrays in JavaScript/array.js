@@ -7,6 +7,8 @@
 // arr.unshift(2);  unshift add karta ha array ke Start ma
 // console.log(arr);
 
+const { ar } = require("zod/locales");
+
 // arr.shift(); shift remove karta ha array ke start se
 // console.log(arr);
 // let arr = [4,5,6,7,61,71,8];
@@ -475,3 +477,90 @@
 
 
 
+// let arr = [ 1,4,5,6,7];
+// console.log(arr);
+// arr[2]=2000;
+// console.log(arr);
+
+
+// .......push and pop
+// let arr = [ 1,23,4,5,6,3,33,6];
+// arr.push(60690);
+// console.log(arr);
+// arr.pop();
+// console.log(arr);
+
+// unshift and shift;
+// let arr = [22,33,4,22];
+// // arr.unshift(242);
+// // console.log(arr);
+// arr.shift();
+// console.log(arr);
+
+// .....splice and slice
+// let arr =[12,33,44,66,77];
+// arr.splice(1,2,55)
+// console.log(arr);
+
+// sort method in array
+// let num = [1,53,2,6,3,5,9,33];
+// let arrange = num.sort((a,b)=> a-b)
+// console.log(num);
+
+// let num = [1,53,2,6,3,5,9,33];
+// let descending =num.sort((a,b)=>b-a)
+// console.log(num);
+
+
+// let fruit = ['Banana','Apple','Mongo','Grips'];
+// let arrange = fruit.sort();
+// console.log(fruit);
+
+
+// Array iteration methods or Functional array methods
+// ..........Map...........
+// let arr = [1,2,3,4,5,6,7,8];
+// let newArr = arr.map((elem)=>{
+//        return elem*2;
+// })
+// console.log(newArr);
+
+
+// .........forEach.........
+// let student = [ 'ali','ahmad','shafqat'];
+// student.forEach((student)=>{
+//     console.log(student);
+    
+// })
+
+
+// let arr = [1,2,3,4,5];
+// arr.forEach((elem)=>{
+//     arr=elem*2
+// })
+// console.log(arr);
+
+
+
+// let arr = [ 2,3,4,6,56,7,5,89];
+// let newArr = arr.filter((elem)=>{
+//     return elem >6;
+//     newArr.sort((a,b)=>a-b)
+//     console.log(newArr);
+    
+
+
+// })
+// console.log(newArr);
+// let arr = [2, 3, 4, 6, 56, 7, 5, 89];
+
+// let newArr = arr.filter((elem) => elem > 6);
+// newArr.sort((a, b) => a - b);
+
+// console.log(newArr); // [7, 56, 89]
+
+// let num = [2,1,4,8];
+// let result = num.reduce((old,new1)=>{
+//     return old+new1
+// })
+// console.log(result);
