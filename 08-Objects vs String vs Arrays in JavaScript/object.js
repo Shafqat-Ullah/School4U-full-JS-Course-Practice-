@@ -643,3 +643,111 @@
 
 // let url = createUrl(params)
 // console.log(url)
+
+
+
+// ............object topic .................;
+// let car ={
+//     color   : "yellow",
+//     speed : 150,
+//     brand : ' honda'
+// }
+// console.log(car.speed);
+
+
+// let student ={
+//     name : "shafqat ullah",
+//     city :'islamabad',
+//     age : 20,
+//     class : "BSCS"
+// }
+// console.log(student);
+// delete student.age;
+// console.log(student);
+
+// 8. Can an Object contain different data types?
+// Yes! An object can contain strings, numbers, booleans, arrays, functions, and even other objects.
+
+// let student={
+//     name : 'shafqat ullah',
+//     age : 20,
+//     isStudent : true,
+//     skills : ['HTML','CSS','JavaScript'],
+//     address : {
+//         city : 'peshawar',
+//     }
+// }
+// console.log(student);
+// console.log(student.skills[0]);
+// console.log(student.address.city);
+
+
+// let user = {
+//     name: "Shafqat",
+//     address: {
+//         city: "Peshawar",
+//         country: "Pakistan"
+//     }
+// };
+
+// console.log(user.address.city);
+
+
+// let user2 ={
+//     name : "shafqat",
+//     address :{
+//         city : 'kpk',
+//         country : 'pak',
+//     }
+// }
+// console.log(user2.name);
+
+// Object with an Array
+// let student = {
+//     name: "Shafqat",
+//     subjects: ["JavaScript", "React", "Node.js"]
+// };
+
+// console.log(student.subjects[2]); // Node.js
+
+
+// 11. Object with a Function (Methods)
+
+// let car = {
+//     brand: "Honda",
+//     color: "Red",
+//     maxSpeed: 200,
+//     start: function() {
+//         console.log("Starting the car");    
+// }   
+// }
+// car.start(); // Starting the car
+
+// The this keyword in Objects
+// let person = {
+//     name: "Shafqat",
+//     greet: function() {
+//         console.log(`Hello, my name is ${this.name}`);
+//     }
+// };
+// person.greet(); // Hello, my name is Shafqat
+
+
+
+// Object.keys()
+let student = {
+    name: "Shafqat",
+    age: 20,
+    city: "Peshawar"
+};
+
+// console.log(Object.keys(student)); // ["name", "age", "city"]
+
+// // B. Object.values()
+// console.log(Object.values(student)); // ["Shafqat", 20, "Peshawar"]
+
+// // C. Object.entries()
+// console.log(Object.entries(student)); // [["name", "Shafqat"], ["age", 20], ["city", "Peshawar"]]
+
+// D. Object.assign()
+console.log(Object.assign({}, student)); // { name: "Shafqat", age: 20, city: "Peshawar" }
