@@ -7,6 +7,8 @@
 //         console.log("stop the car");
 //         return 1;
 
+const { object } = require("zod")
+
 //     },
 //     start : function(){
 //         console.log("Starting the Car");
@@ -735,11 +737,11 @@
 
 
 // Object.keys()
-let student = {
-    name: "Shafqat",
-    age: 20,
-    city: "Peshawar"
-};
+// let student = {
+//     name: "Shafqat",
+//     age: 20,
+//     city: "Peshawar"
+// };
 
 // console.log(Object.keys(student)); // ["name", "age", "city"]
 
@@ -750,4 +752,103 @@ let student = {
 // console.log(Object.entries(student)); // [["name", "Shafqat"], ["age", 20], ["city", "Peshawar"]]
 
 // D. Object.assign()
-console.log(Object.assign({}, student)); // { name: "Shafqat", age: 20, city: "Peshawar" }
+// console.log(Object.assign({}, student)); // { name: "Shafqat", age: 20, city: "Peshawar" }
+
+
+// let car ={
+//     color :'red',
+//     brand : 'honda',
+//     price : 200000000,
+//     stop : ()=>{
+//         console.log('stop the car');
+//         return ('stop successfully')
+//     },
+//     start : ()=>{
+//         console.log('now you can go');
+//         return ('start successfully')
+        
+//     }
+
+// }
+// console.log(car.color);
+// console.log(car.start());
+// delete car.price;
+// console.log(car);
+
+
+
+// let car ={
+//     color :'red',
+//     brand : 'honda',
+//     price : 200000000,
+//    greet : function(){
+
+//     console.log('the car color is :'+this.color);
+    
+//    }
+
+// }
+// car.greet()
+
+// let car ={
+//     color :'red',
+//     brand : 'honda',
+//     price : 200000000,
+   
+// }
+// let keys = Object.keys(car);
+// console.log(keys);
+
+// let value = Object.values(car);
+// console.log(value);
+
+// let entries = Object.entries(car);
+// console.log(entries);
+
+
+
+
+// let obj1 ={
+//     color :'red',
+//     brand : 'honda',
+//     price : 200000000,
+   
+// }
+
+// let obj2 ={
+//     ...obj1
+// }
+// Object.freeze(obj1)
+// delete obj1.color
+// console.log(obj1);
+
+// let obj2 ={}
+
+//     Object.assign(obj2, obj1)
+
+// console.log(obj2);
+
+
+
+
+
+// let car ={
+//     color :'red',
+//     speed :50,
+//     brand : 'honda',
+// }
+// // Object.freeze(car);
+// Object.seal(car);
+// car.speed=100;
+// console.log(car.speed);
+// // car.hasOwnProperty('color');
+// console.log(car.hasOwnProperty('color'));
+
+
+let car ={
+    speed :200,
+    color :'yellow',
+    brand : 'tota',
+};
+let {speed,color,brand} = car
+console.log(speed,color,brand);
