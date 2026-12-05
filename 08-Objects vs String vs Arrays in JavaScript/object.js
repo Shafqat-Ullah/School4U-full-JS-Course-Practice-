@@ -845,10 +845,139 @@ const { object } = require("zod")
 // console.log(car.hasOwnProperty('color'));
 
 
-let car ={
-    speed :200,
-    color :'yellow',
-    brand : 'tota',
+// let car ={
+//     speed :200,
+//     color :'yellow',
+//     brand : 'tota',
+// };
+// let {speed,color,brand} = car
+// console.log(speed,color,brand);
+
+
+// ............Questions ....................
+// 1. Create a person object with properties: name, age, and city. Then
+// a) Log each property as: value of “name” property is “manas” using loop.
+// b) Add a new property called email to the person object.
+// c) Delete “city” property from person object.
+
+// let person = {
+//     name : "Shafqat Ullah",
+//     age : 20,
+//     city : "peshawar"
+// }
+
+// // a) Log each property using a loop
+// for (let key in person) {
+//     console.log(`value of "${key}" property is "${person[key]}"`);
+// }
+
+// // b) Add a new property called email
+// person.email = "shafqat@example.com";
+
+// // c) Delete "city" property
+// delete person.city; 
+
+
+
+
+// Q2 Create a function that takes an object with firstName, middleName, lastName properties and returns
+// the full name.
+// let obj= {
+//     firstName :"ali",
+//     middleName : 'ahmad',
+//     lastName : 'khan'
+// }
+// let fullName =(obj)=>{
+//     return `${obj.firstName} ${obj.middleName} ${obj.lastName}`;
+// }
+// console.log(fullName(obj));
+
+
+
+// Q3. Write a function that takes object and returns the number of properties in an object.
+// let car = {
+//     color :'red',
+//     brand : 'honda',
+//     price : 200000000,
+// }
+// let propertyCount =(car)=>{
+//     return Object.keys(car).length
+// }
+// console.log(propertyCount(car));
+
+
+
+// Q4. Write a function that returns an array of names of users who have the role “admin”.
+
+// let users = [
+//     { name: "Alice", role: "admin" },
+//     { name: "Bob", role: "user" },
+//     { name: "Charlie", role: "admin" },
+//     { name: "David", role: "user" }
+// ];
+
+// let getAdminNames = (usersArray) => {
+//     return usersArray
+//         .filter(user => user.role === "admin")
+//         .map(user => user.name);
+// };
+
+// console.log(getAdminNames(users));
+
+
+// Q5 5. Write a function searchProducts(products, keyword) that returns an array of products whose name
+// includes the given keyword (case-insensitive).
+// let products = [
+//     { id: 1, name: "iPhone 14" },
+//     { id: 2, name: "Samsung Galaxy" },
+//     { id: 3, name: "Google Pixel" }
+// ];
+
+// let searchProducts = (productsArray, keyword) => {
+//     return productsArray.filter(product =>
+//         product.name.toLowerCase().includes(keyword.toLowerCase())
+//     );
+// };
+
+// console.log(searchProducts(products, "iPhone"));
+
+
+
+// Q6. Write a function groupByPost(comments) that returns an object grouping comments by postId:
+// let comments = [
+//     { postId: 1, comment: "hello" },
+//     { postId: 2, comment: "awesome video bhaiya" }, 
+//     { postId: 1, comment: "how are you" },
+//     { postId: 1, comment: "hello" },
+//     { postId: 2, comment: "awesome video bhaiya" },
+//     { postId: 1, comment: "how are you" }
+// ];
+
+// let groupByPost = (commentsArray) => {
+//     return commentsArray.reduce((grouped, comment) => {
+//         if (!grouped[comment.postId]) {
+//             grouped[comment.postId] = [];
+//         }
+//         grouped[comment.postId].push(comment);
+//         return grouped;
+//     }, {});
+// };
+
+// console.log(groupByPost(comments));
+
+// 7 7.
+
+// Write a function buildQuery(params) that returns
+
+// const params = { search: "laptop", page: 2, sort: "price" }; 
+let params = {
+    search: "laptop",
+    page: 2,
+    sort: "price"
 };
-let {speed,color,brand} = car
-console.log(speed,color,brand);
+let buildQuery = (params) => {
+    return Object.entries(params)
+        .map(([key, value]) => `${key}=${value}`)
+        .join('&');
+}
+console.log(buildQuery(params));
