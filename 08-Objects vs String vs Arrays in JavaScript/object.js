@@ -970,14 +970,14 @@ const { object } = require("zod")
 // Write a function buildQuery(params) that returns
 
 // const params = { search: "laptop", page: 2, sort: "price" }; 
-let params = {
-    search: "laptop",
-    page: 2,
-    sort: "price"
-};
-let buildQuery = (params) => {
-    return Object.entries(params)
-        .map(([key, value]) => `${key}=${value}`)
-        .join('&');
-}
-console.log(buildQuery(params));
+// let params = {
+//     search: "laptop",
+//     page: 2,
+//     sort: "price"
+// };
+// let buildQuery = (params) => {
+//     return Object.entries(params)
+//         .map(([key, value]) => `${key}=${value}`)
+//         .join('&');
+// }
+// console.log(buildQuery(params));
