@@ -1,7 +1,7 @@
 
 // 1 DOM
 
-const { number } = require("zod")
+// const { number } = require("zod")
 
 // 2 SELECTION OF HTML ELEMENT
 // let a = document.querySelector("h1");
@@ -379,8 +379,8 @@ const { number } = require("zod")
 //     alert(Event)
 // })
 
-let button = document.querySelector('button')
-let box = document.querySelector('.box')
+// let button = document.querySelector('button')
+// let box = document.querySelector('.box')
 // box.addEventListener('mousedown',()=>{
 //     console.log('the mouse is down');
 //     box.addEventListener('mouseup',()=>{
@@ -456,5 +456,50 @@ let box = document.querySelector('.box')
 // // incBtn.computedStyleMap.backgroundColor='red'
 // })
 // decBtn.addEventListener('click',()=>{
+
+// })
+
+// how to change the text of para using js
+// let a = document.querySelector('p')
+// a.innerHTML = 'my name is khan '
+
+// how  to change css using js
+
+// let a = document.querySelector('p');
+// a.style.backgroundColor ='red';
+// a.style.color ='yellow';
+
+
+// let a = document.querySelector('h1');
+// a.addEventListener('click',()=>{
+// console.log('hello how are you this event click');
+// // a.innerHTML='hello bro how are you this event click'/
+// a.style.backgroundColor='red'
+// a.style.fontFamily ='cursive'
+
+// })
+
+// let a = document.querySelector('button');
+// let c = document.querySelector('.OFF');
+// a.addEventListener('click',()=>{
+//     let b = document.querySelector('p');
+//     b.style.backgroundColor='green';
+//     b.style.color='white';
+//     b.style.fontWeight='bold';
+
+//     b.style.scale='1.2'
+
+
+
+    
+// })
+
+// c.addEventListener('click',()=>{
+//     let d= document.querySelector('p');
+//     d.style.backgroundColor='yellow';
+//     d.style.color='white';
+//     d.style.fontWeight='bold';
+//     d.style.scale='0.5'
+    
 
 // })
