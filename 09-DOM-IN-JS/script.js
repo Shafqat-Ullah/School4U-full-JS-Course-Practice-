@@ -503,3 +503,37 @@
     
 
 // })
+
+// let a = document.getElementById('para')
+// a.innerHTML='hello';
+// console.log(a);
+
+// let x =document.getElementsByClassName('text')
+// x.innerHTML='ye chnage ha';
+// console.log(x);
+
+// console.log(document.getElementsByClassName('text'));
+
+
+
+// let h1 = document.querySelector('div')
+// h1.createElement('h1')
+// h1.innerHTML='hello bro how are you';
+// h1.append(h1)
+
+// let div = document.querySelector('div');
+
+// let h1 = document.createElement('h1');
+
+// h1.innerHTML = 'Hello bro, how are you?';
+
+// div.append(h1);
+
+
+
+
+// let h1 = document.createElement('h1');
+
+// h1.innerHTML = 'Hello bro, how are you?';
+
+// document.body.append(h1);
