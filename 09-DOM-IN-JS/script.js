@@ -537,3 +537,22 @@
 // h1.innerHTML = 'Hello bro, how are you?';
 
 // document.body.append(h1);
+
+
+// .... i want to create element under the div tag
+// let div = document.querySelector('div');
+// let p = document.createElement('p');
+// p.innerHTML ='hello bro this element is created under the div tag';
+// div.append(p)
+
+
+
+
+// . now i want to create element  without using div tag
+// let p = document.createElement('p');
+// p.innerHTML = 'hello this is p tag created using js using append method';
+// document.body.append(p);
+
+// let text = document.createElement('p')
+// text.innerHTML = 'hello this is p tag created using js using prepend method';
+// document.body.prepend(text);
