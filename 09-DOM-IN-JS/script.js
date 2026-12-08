@@ -556,3 +556,42 @@
 // let text = document.createElement('p')
 // text.innerHTML = 'hello this is p tag created using js using prepend method';
 // document.body.prepend(text);
+
+
+
+
+//Question No 1  :1. Create a paragraph with text “mai tumse pyar nahi karta hun” and add background color to black and
+// font color to green using javascript.
+// let p = document.createElement('p');
+// p.innerHTML ="mai tumse payar nahi karta ho";
+// p.style.backgroundColor='black';
+// p.style.color='green';
+// document.body.append(p)
+
+
+
+// Question No 2: Create a button with text “Click Me” and add it to the paragraph created in question 1 using javascript.
+// let button = document.createElement('button');
+// button.innerHTML = 'click me';
+// p.prepend(button);
+
+
+// Question No 3: 3. Create a <div> tag in html and give it a class & some styling. Now create a new class in css and try
+// to append this class to the <div> element.
+
+// let div = document.querySelector('.box');
+// div.setAttribute('class', `${div.getAttribute('class')} box2`);
+// console.log(div.getAttribute('class'));
+
+// Challenge 1:
+// Create a function that takes node and newTagName and replace the node from the new node with changed tag name in the DOM.
+// let node = document.querySelector('.box');
+// function replaceNodeWithNewTag(node, newTagName) {
+//   const newNode = document.createElement(newTagName);
+//   newNode.innerHTML = node.innerHTML; // Copy the content of the old node to the new node
+//   node.parentNode.replaceChild(newNode, node); // Replace the old node with the new node
+// }
+// let newTagName = 'section'; // Example new tag name
+// replaceNodeWithNewTag(node, newTagName);
+// let replacedNode = document.querySelector(newTagName);
+// console.log(replacedNode); // Log the new node to verify the replacement
