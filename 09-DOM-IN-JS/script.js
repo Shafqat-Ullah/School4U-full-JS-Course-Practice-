@@ -713,26 +713,49 @@ let h3 = document.querySelector('h3');
 // })
 
 
-let form =document.querySelector('form')
-let name =document.querySelector('#name')
-let email =document.querySelector('#email')
-let submit =document.querySelector('#submit')
-let body =document.querySelector('body')
+// let form =document.querySelector('form')
+// let name =document.querySelector('#name')
+// let email =document.querySelector('#email')
+// let submit =document.querySelector('#submit')
+// let body =document.querySelector('body')
 
 
 
-form.addEventListener('click',(event)=>{
-    event.preventDefault();
-    console.log(name.value,email.value);
+// form.addEventListener('click',(event)=>{
+//     event.preventDefault();
+//     console.log(name.value,email.value);
 
 
-    let div =document.createElement('div');
-    div.innerHTML= `<p>${name.value}</p>
-    <p>${name.value}</p>`
+//     let div =document.createElement('div');
+//     div.innerHTML= `<p>${name.value}</p>
+//     <p>${name.value}</p>`
 
 
-    body.append(div)
+//     body.append(div)
     
 
+
+//
+//  })
+
+// let h2 = document.querySelector('h2')
+let createElement = document.createElement('h2');
+createElement.innerHTML='hello'
+document.body.append(createElement)
+createElement.style.backgroundColor='red'
+
+
+let button = document.querySelector('button');
+let body = document.querySelector('body')
+button.addEventListener('click',()=>{
+body.style.backgroundColor='red'
 })
+
+
+// Attributes 
+let btn = document.querySelector('button');
+btn.setAttribute('class','btn1')
+let btn1 = document.querySelector('.btn1');
+// btn1.style.backgroundColor='yellow'
+btn1.setAttribute('style','background-color:green;color:red')
 
