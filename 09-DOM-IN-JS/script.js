@@ -595,3 +595,144 @@
 // replaceNodeWithNewTag(node, newTagName);
 // let replacedNode = document.querySelector(newTagName);
 // console.log(replacedNode); // Log the new node to verify the replacement
+
+
+
+// Manipulate CSS using JavaScript
+
+
+
+// let h3 = document.querySelector('h3');
+// h3.style.backgroundColor ='green';
+// h3.style.color='white';
+// h3.style.fontSize='30px';
+// h3.style.textAlign='center';
+// h3.style.borderRadius='20px';
+
+
+
+let h3 = document.querySelector('h3');
+// h3.className='redBg';
+
+// h3.setAttribute('class','redBg');
+
+// h3.setAttribute('style','background-color:green')
+
+// h3.style.backgroundColor ='green';
+
+// h3.style.cssText='background-color:green;color:white;font-size:30px;text-align:center;border-radius:20px';
+
+// h3.classList.add('redBg');  es ma ham multiple class add kar sakte ha
+
+// h3.classList.remove('redBg'); // es ma ham multiple class remove kar sakte ha
+
+// h3.classList.toggle('redBg'); // es ma ham multiple class toggle kar sakte ha
+
+// h3.classList.contains('redBg'); // es ma ham multiple class check kar sakte ha
+
+
+// let body = document.querySelector('body');
+// let button = document.querySelector('button');
+// let theme='light';
+// button.addEventListener('click',()=>{
+//     if(theme==='light'){
+//         body.style.backgroundColor='green';
+//         body.style.color='white';
+//         // button.innerHTML='Dark';
+//         theme='dark';
+//     }else if(theme==='dark'){
+//         body.style.backgroundColor='white';
+//         body.style.color='black';
+//         // button.innerHTML='Light';
+//         theme='yellow';
+//     }else if(theme==='yellow'){
+//         body.style.backgroundColor='yellow';
+//         body.style.color='black';
+     
+//         theme='blue';
+//     }else if(theme==='blue'){
+//         body.style.backgroundColor='blue';
+//         body.style.color='white';
+//         theme='light';
+//     }
+// }   )
+
+
+
+
+
+
+// 1. Create a simple website with theme changing functionality.
+
+// 
+// 2. Solve first question by changing css class.
+
+// 3. Solve the first question by toggle css class.
+// 
+
+
+
+// let firstBtn = document.querySelector('.firstBtn')
+// firstBtn.onclick=()=>{
+//     console.log('button click ho giea ha');
+    
+// }
+
+
+// ...........Event Listener ............
+// let btn =document.querySelector('.firstBtn');
+// btn.addEventListener('click',()=>{
+//     console.log('Click ho giea ha Event listener se ');
+    
+// })
+
+
+
+// ........Event Object ..........
+// let btn = document.querySelector('firstBtn');
+// btn.addEventListener('click',function(event){
+//     console.log(event.type);
+    
+// })
+
+
+// Most Used Events:
+
+
+
+
+// let btn1 =document.querySelector('.btn1')
+// let btn2 =document.querySelector('.btn2')
+// let num =document.querySelector('.num')
+
+// btn1.addEventListener('click',()=>{
+//     num.innerHTML=Number(num.innerHTML)+1
+// })
+// btn2.addEventListener('click',()=>{
+//     num.innerHTML=Number(num.innerHTML)-1
+// })
+
+
+let form =document.querySelector('form')
+let name =document.querySelector('#name')
+let email =document.querySelector('#email')
+let submit =document.querySelector('#submit')
+let body =document.querySelector('body')
+
+
+
+form.addEventListener('click',(event)=>{
+    event.preventDefault();
+    console.log(name.value,email.value);
+
+
+    let div =document.createElement('div');
+    div.innerHTML= `<p>${name.value}</p>
+    <p>${name.value}</p>`
+
+
+    body.append(div)
+    
+
+})
+
