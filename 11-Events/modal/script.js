@@ -3,9 +3,9 @@ let modalContainer = document.querySelector(".modelContainer");
 let closeBtn = document.querySelector(".closeBtn");
 btn.addEventListener("click", function () {
 
-    // console.log("Button clicked");
+    // console .log("Button clicked");
     modalContainer.style.display = "flex";
-});
+}); 
 
 closeBtn.addEventListener("click", function () {
     modalContainer.style.display = "none";
